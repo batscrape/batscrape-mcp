@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.batscrape/scrapers",
+  "title": "BatScrape scrapers (via Apify MCP)",
+  "description": "Scrape Threads, Reddit, TikTok Shop, TikTok, Douyin and Realtor.com via Apify's hosted MCP server",
+  "websiteUrl": "https://batscrape.com",
+  "repository": {
+    "url": "https://github.com/batscrape/batscrape-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://batscrape.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=batscrape/threads-scraper,batscrape/reddit-scraper,batscrape/tiktok-shop-scraper,batscrape/tiktok-scraper,batscrape/Douyin-scraper,batscrape/realtor-scraper,batscrape/followscores-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Apify API token, for example 'Bearer <apify-api-token>'. Clients that support OAuth can sign in to Apify in the browser instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
