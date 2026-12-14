@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "batscrape-scrapers": {
+      "url": "https://mcp.apify.com/?tools=batscrape/threads-scraper,batscrape/reddit-scraper,batscrape/tiktok-shop-scraper,batscrape/tiktok-scraper,batscrape/Douyin-scraper,batscrape/realtor-scraper,batscrape/followscores-scraper"
+    }
+  }
+}
